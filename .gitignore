@@ -1,0 +1,17 @@
+# Visual Studio and per-user project settings
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# .NET and Visual Studio JavaScript project build output
+[Bb]in/
+[Oo]bj/
+[Tt]est[Rr]esults/
+
+# Local environment settings
+.env
+.env.*
+!.env.example
+!.env.*.example

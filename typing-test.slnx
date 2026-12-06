@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="typing-test.client/typing-test.client.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="typing-test.Server/typing-test.Server.csproj" />
+</Solution>
