@@ -1,0 +1,27 @@
+services:
+  app_database:
+    image: postgres:18
+    container_name: typing_test_db
+    environment:
+      - POSTGRES_USER=typing_test
+      - POSTGRES_PASSWORD=typing_test
+      - POSTGRES_DB=typing_test_local
+    ports:
+      - 127.0.0.1:5432:5432
+    volumes:
+      - pgdata18:/var/lib/postgresql
+    restart: always
+  
+  typing-test.server:
+    image: ${DOCKER_REGISTRY-}typingtestserver
+    build:
+      context: .
+      dockerfile: typing-test.Server/Dockerfile
+    depends_on:
+        - "app_database"
+    environment: 
+         - ConnectionStrings:DefaultConnection="Host=app-database;Database=typing_test_local;Username=typing_test;Password=typing_test;"
+         - ASPNETCORE_URLS=http://+80;
+
+volumes:
+  pgdata18:

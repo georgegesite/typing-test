@@ -15,3 +15,12 @@
 .env.*
 !.env.example
 !.env.*.example
+
+# Local teaching workspace created by the teach skill
+/MISSION.md
+/RESOURCES.md
+/NOTES.md
+/lessons/
+/reference/
+/learning-records/
+/assets/

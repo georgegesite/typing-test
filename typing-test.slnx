@@ -1,4 +1,7 @@
 <Solution>
+  <Project Path="docker-compose.dcproj">
+    <Build />
+  </Project>
   <Project Path="typing-test.client/typing-test.client.esproj">
     <Build />
     <Deploy />
